@@ -1,4 +1,4 @@
-#Motivation
+# Motivation
 
 ## Python 2.x 
 The initial reason for writing this package for Python 2.x, was to allow an easy import of packages that were not properly installed, i.e. by simply indicating the relative path.
@@ -18,4 +18,4 @@ You can either install it from [Pypi](https://pypi.python.org/pypi/repackage/0.6
 
 Or attach to this repository and run:
 
-   $ python setup.py install
+    $ python setup.py install
