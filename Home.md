@@ -19,3 +19,5 @@ You can either install it from [Pypi](https://pypi.python.org/pypi/repackage/0.6
 Or attach to this repository and run:
 
     $ python setup.py install
+
+According to your settings, you may need to replace `python` by either `python2` or `python3` according to the Python version for which you want to install repackage. 
